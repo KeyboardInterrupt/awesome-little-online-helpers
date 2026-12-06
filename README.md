@@ -1,4 +1,4 @@
-# Awesome Little Online Helpers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+﻿# Awesome Little Online Helpers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A collaborative curated list of awesome little online helpers and tools.
 
@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Lifevor](https://lifevor.com/en/) - Privacy-first collection of 190+ free browser-local calculators, converters, and developer utilities with zero uploads.
 
 ### Investigate suspicious URLs & Files
 
@@ -48,3 +49,4 @@
 
 - [Decompiler Explorer](https://dogbolt.org/) - Interactive online decompiler which shows equivalent C-like output of decompiled programs from many popular decompilers.
 - [Compiler Explorer](https://godbolt.org/) - Interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more).
+
