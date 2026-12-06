@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [SnapHTML](https://snaphtml.one/invoice-html-to-pdf) - Convert HTML, uploaded HTML files or public URLs to PDF, PNG or JPG through a free browser converter that requires sign-in.
 
 ### Investigate suspicious URLs & Files
 
