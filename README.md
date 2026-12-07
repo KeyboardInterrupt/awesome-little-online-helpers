@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Bar Chart Maker](https://barchartmaker.org/) - Free browser-based bar chart maker. Paste or import spreadsheet data, choose from 14 chart types, export PNG or SVG. No signup, nothing uploaded.
 
 ### Investigate suspicious URLs & Files
 
