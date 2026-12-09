@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [CutReady](https://cutready.site/layered-svg-converter) - Trace PNG and JPG artwork into separate SVG color layers using a free browser tool.
 
 ### Investigate suspicious URLs & Files
 
