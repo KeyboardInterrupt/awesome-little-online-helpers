@@ -48,3 +48,7 @@
 
 - [Decompiler Explorer](https://dogbolt.org/) - Interactive online decompiler which shows equivalent C-like output of decompiled programs from many popular decompilers.
 - [Compiler Explorer](https://godbolt.org/) - Interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more).
+
+## Audio & Media
+
+- [SCloudConvert](https://scloudconvert.com) - Free online SoundCloud to MP3 audio converter right in your browser with no signup or installs.
