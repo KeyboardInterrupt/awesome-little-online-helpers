@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Play Color by Number](https://playcolorbynumber.com/) - Dual-engine pixel grid and smooth vector color-by-number studio, OKLab photo converter, and printable Perler bead pattern maker running locally in the browser.
 
 ### Investigate suspicious URLs & Files
 
