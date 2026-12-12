@@ -19,6 +19,7 @@
 - [gitignore.io](https://www.toptal.com/developers/gitignore) - Create useful .gitignore files for your project.
 - [README.so](https://readme.so/) - Simple editor that allows you to quickly add and customize all the sections you need for your project's readme.md file.
 - [JSON Hero](https://jsonhero.io/) - JSON Hero makes reading and understand JSON files easy by giving you a clean and beautiful UI.
+- [AutoCat Dev Tools](https://autocatsol.com/dev/) - Thirty-two single-purpose developer utilities that run in the browser with no install, account or upload, including JWT decoding, SQL formatting, cron parsing, text diffing and UUID and SHA-256 checks.
 
 ### IT Administration
 
