@@ -41,6 +41,8 @@
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
 
+- [ShortURL Wiki](https://shorturl.wiki/) - Shorten URLs and download QR codes for web sharing; the web tool is free, while recurring API usage has paid plans.
+
 ### Investigate suspicious URLs & Files
 
 - [Virus Total](https://www.virustotal.com/gui/home/url) - Analyse suspicious files, domains, IPs and URLs to detect malware and other breaches, automatically share them with the IT security community.
