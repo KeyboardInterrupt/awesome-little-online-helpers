@@ -23,6 +23,7 @@
 ### IT Administration
 
 - [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html) - This calculator returns information regarding Internet Protocol version 4 (IPv4) and IPv6 subnets.
+- [BestIPHider Subnet Calculator](https://bestiphider.com/subnet-calculator/) - IPv4 subnet calculator for an address with a prefix or mask, showing network, broadcast, usable host range, wildcard, binary mask and address scope, plus an IPv6 prefix explainer.
 - [Chmod Calculator](https://chmod-calculator.com/) - An awesome Chmod Calculator to convert Linux file permissions between different formats.
 - [crontab guru](https://crontab.guru/) - Quick and simple editor for cron schedule expressions.
 - [MySQL Memory Calculator](https://www.mysqlcalculator.com/) -  Calculate the maximum MySQL memory usage based on settings in your my.cnf file.
