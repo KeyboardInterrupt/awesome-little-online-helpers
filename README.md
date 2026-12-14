@@ -10,6 +10,8 @@
     - [Investigate suspicious URLs & Files](#investigate-suspicious-urls--files)
     - [Computer Science](#computer-science)
 
+- [Document Conversion](#document-conversion)
+
 ## IT Professions
 
 ### Programming
@@ -48,3 +50,9 @@
 
 - [Decompiler Explorer](https://dogbolt.org/) - Interactive online decompiler which shows equivalent C-like output of decompiled programs from many popular decompilers.
 - [Compiler Explorer](https://godbolt.org/) - Interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more).
+
+## Document Conversion
+
+Tools for converting documents into portable reading formats.
+
+- [PDFtoEPUB](https://pdftoepub.app/en) - Convert a PDF into an EPUB preview; free previews cover 10 pages and 3 files per UTC day, while full conversion has plan limits and reading order, OCR and images require review.
