@@ -31,6 +31,8 @@
 - [endoflife.date](https://endoflife.date) - This site maintains quick links for checking End Of Life dates for various tools and technologies.
 
 ### Web Development/Design
+
+- [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - Free page SEO and Product/Offer structured-data checks, plus a product JSON-LD generator; no account required.
 - [www.urlencoder.io](https://www.urlencoder.io/) - This helps with quickly encoding URL's.
 - [www.urldecoder.io](https://www.urldecoder.io/) - This helps with quickly decoding URL's.
 - [Animista](https://animista.net/) - A collection of pre-made CSS animations, tweak them and you will be able to copy and paste the code into your website.
