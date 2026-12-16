@@ -27,6 +27,7 @@
 - [crontab guru](https://crontab.guru/) - Quick and simple editor for cron schedule expressions.
 - [MySQL Memory Calculator](https://www.mysqlcalculator.com/) -  Calculate the maximum MySQL memory usage based on settings in your my.cnf file.
 - [SSL Configuration Generator](https://ssl-config.mozilla.org/) - An easy-to-use secure configuration generator for web, database, and mail software.
+- [NoctHost SSH hardening config generator](https://nocthost.com/tools/sshd-config-generator) - Builds an OpenSSH server config or drop-in with options for key-only login and allowed users.
 - [SSL Server Test](https://www.ssllabs.com/ssltest/) - A comprehensive free SSL test for your public web servers.
 - [endoflife.date](https://endoflife.date) - This site maintains quick links for checking End Of Life dates for various tools and technologies.
 
