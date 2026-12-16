@@ -10,6 +10,7 @@
     - [Investigate suspicious URLs & Files](#investigate-suspicious-urls--files)
     - [Computer Science](#computer-science)
 
+- [PDF and Image Tools](#pdf-and-image-tools)
 ## IT Professions
 
 ### Programming
@@ -48,3 +49,7 @@
 
 - [Decompiler Explorer](https://dogbolt.org/) - Interactive online decompiler which shows equivalent C-like output of decompiled programs from many popular decompilers.
 - [Compiler Explorer](https://godbolt.org/) - Interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more).
+
+### PDF and Image Tools
+
+- [ScanMaster](https://scanmaster.site) - 238 free PDF and image tools (merge, split, compress, convert and OCR) that run in the browser, with no signup and no uploads.
