@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Qiayan Text Diff Checker](https://tools.qiayanai.com/tools/diff-checker/) - Compare two versions of plain text in the browser and download the result as a unified diff.
 
 ### Investigate suspicious URLs & Files
 
