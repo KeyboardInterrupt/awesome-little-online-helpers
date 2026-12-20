@@ -48,3 +48,4 @@
 
 - [Decompiler Explorer](https://dogbolt.org/) - Interactive online decompiler which shows equivalent C-like output of decompiled programs from many popular decompilers.
 - [Compiler Explorer](https://godbolt.org/) - Interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more).
+- [Refrigerator Cubic Feet Calculator — Refrigerator Cubic Feet Calculator | CubicCalc](https://cubictofeetcalculator.cc/refrigerator-cubic-feet-calculator/) - Free refrigerator cubic feet calculator. Estimate refrigerator capacity from width, depth, and height in inches, with liters, gallons, usabl
