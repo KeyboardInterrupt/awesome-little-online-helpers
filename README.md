@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Kitnuv Image Compressor](https://kitnuv.com/en/compress-image.html) - Compresses JPG, PNG, WebP and HEIC images to a chosen size in the browser without uploading them.
 
 ### Investigate suspicious URLs & Files
 
