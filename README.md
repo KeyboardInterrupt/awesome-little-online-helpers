@@ -44,6 +44,7 @@
 ### Investigate suspicious URLs & Files
 
 - [Virus Total](https://www.virustotal.com/gui/home/url) - Analyse suspicious files, domains, IPs and URLs to detect malware and other breaches, automatically share them with the IT security community.
+- [HackerMe](https://hackerme.ai/) - External website security scanner with a free tier that reports findings and fixes in plain language.
 ### Computer Science
 
 - [Decompiler Explorer](https://dogbolt.org/) - Interactive online decompiler which shows equivalent C-like output of decompiled programs from many popular decompilers.
