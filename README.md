@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Laogui Tools](https://www.laogui.site/) - 160+ client-side developer, PDF, image, and hardware utilities running locally in the browser (WASM SQLite, Biome, Web Serial, whiteboard) with offline PWA support.
 
 ### Investigate suspicious URLs & Files
 
