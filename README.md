@@ -40,6 +40,7 @@
 - [Undesign](https://undesign.learn.uno/) - Collection of free design tools and resources for makers, developers and designers.
 - [CSS Generator Tool](https://cssgenerator.org/) - A CSS generator that helps you demonstrate and quickly generate CSS declarations for your website.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and resize existing pixel art in the browser, with local image processing.
+- [Stripe Test Cards](https://plandalf.com/tools/stripe-test-cards) - Stripe test card numbers with copy buttons, for successful payments, declines, 3D Secure and disputes.
 
 ### Investigate suspicious URLs & Files
 
