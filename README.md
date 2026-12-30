@@ -29,6 +29,7 @@
 - [SSL Configuration Generator](https://ssl-config.mozilla.org/) - An easy-to-use secure configuration generator for web, database, and mail software.
 - [SSL Server Test](https://www.ssllabs.com/ssltest/) - A comprehensive free SSL test for your public web servers.
 - [endoflife.date](https://endoflife.date) - This site maintains quick links for checking End Of Life dates for various tools and technologies.
+- [Altworthy](https://altworthy.com/alternatives/github) - Compare GitHub alternatives by owner, licence and self-hosting support.
 
 ### Web Development/Design
 - [www.urlencoder.io](https://www.urlencoder.io/) - This helps with quickly encoding URL's.
